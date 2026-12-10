@@ -22,9 +22,9 @@ const useQueryHolidaysByCountries = (monthsData: MonthData[]) => {
             };
         }
 
-        const firstDayCellInFirstMonth = monthsData[0].cells[0].dateString;
+        const firstDayCellInFirstMonth = monthsData[0].dayCells[0].dateString;
         const lastMonthInData = monthsData[monthsData.length - 1];
-        const lastDayCellInLastMonth = lastMonthInData.cells[lastMonthInData.cells.length - 1].dateString;
+        const lastDayCellInLastMonth = lastMonthInData.dayCells[lastMonthInData.dayCells.length - 1].dateString;
 
         const queryOptions = Object.entries(selectedHolidayTypes)
             .filter(([_, isSelected]) => isSelected)
